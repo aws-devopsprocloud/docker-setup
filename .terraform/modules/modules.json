@@ -1,1 +1,1 @@
-{"Modules":[{"Key":"","Source":"","Dir":"."},{"Key":"jenkins_master","Source":"registry.terraform.io/terraform-aws-modules/ec2-instance/aws","Version":"6.4.0","Dir":".terraform/modules/jenkins_master"}]}
+{"Modules":[{"Key":"","Source":"","Dir":"."},{"Key":"docker","Source":"registry.terraform.io/terraform-aws-modules/ec2-instance/aws","Version":"6.4.0","Dir":".terraform/modules/docker"},{"Key":"jenkins_master","Source":"registry.terraform.io/terraform-aws-modules/ec2-instance/aws","Version":"6.4.0","Dir":".terraform/modules/jenkins_master"}]}
